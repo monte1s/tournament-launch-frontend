@@ -1,0 +1,15 @@
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: local('Inter');
+}
+
+body {
+  background: radial-gradient(80vw 60vh at 70% -10%, rgba(138,92,246,0.14), transparent),
+              radial-gradient(60vw 60vh at 10% 20%, rgba(52,211,161,0.10), transparent),
+              #0b0c16;
+}
+
+
